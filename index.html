@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sophia Boleaga — Portfolio</title>
+<link rel="icon" type="image/x-icon" href="images/favicon.ico">
 <meta name="description" content="Sophia Boleaga Herrera — Digital Art Director &amp; Creative Producer · Milan · Net-a-Porter · Marangoni CUM LAUDE">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -326,15 +327,27 @@ footer{padding:28px 28px 40px;border-top:1px solid var(--line);display:flex;just
 
 <!-- COVER -->
 <div id="cover">
-  <div class="folder" id="folder" onclick="openFolder()">
-    <div class="folder-body">
-      <div class="f-big">Sophia</div>
-      <div class="f-ital">Boleaga</div>
-      <div class="f-foot">
-        <span class="f-label">Portfolio — 2026</span>
-        <span class="f-sub">Dive into my creative mind</span>
+  <div style="position:relative;display:inline-block">
+    <!-- Left polaroid -->
+    <div style="position:absolute;top:30px;left:-110px;transform:rotate(-5deg);background:white;padding:8px 8px 28px 8px;box-shadow:4px 6px 20px rgba(31,26,23,0.22);z-index:2;pointer-events:none">
+      <img src="images/sophia_polaroid3.jpg" alt="Sophia Boleaga on set" style="width:120px;display:block;object-fit:cover;object-position:top;height:150px">
+      <div style="text-align:center;margin-top:8px;font-family:var(--H);font-style:italic;font-size:.6rem;color:#888;letter-spacing:.04em">NAP, Milan</div>
+    </div>
+    <!-- Right polaroid -->
+    <div style="position:absolute;bottom:40px;right:-110px;transform:rotate(4deg);background:white;padding:8px 8px 28px 8px;box-shadow:4px 6px 20px rgba(31,26,23,0.22);z-index:2;pointer-events:none">
+      <img src="images/sophia_polaroid2.jpg" alt="Sophia Boleaga" style="width:120px;display:block;object-fit:cover;object-position:top;height:150px">
+      <div style="text-align:center;margin-top:8px;font-family:var(--H);font-style:italic;font-size:.6rem;color:#888;letter-spacing:.04em">on set, Milan</div>
+    </div>
+    <div class="folder" id="folder" onclick="openFolder()">
+      <div class="folder-body">
+        <div class="f-big">Sophia</div>
+        <div class="f-ital">Boleaga</div>
+        <div class="f-foot">
+          <span class="f-label">Portfolio — 2026</span>
+          <span class="f-sub">Dive into my creative mind</span>
+        </div>
+        <div class="f-hint">open ↗</div>
       </div>
-      <div class="f-hint">open ↗</div>
     </div>
   </div>
 </div>
@@ -365,7 +378,6 @@ footer{padding:28px 28px 40px;border-top:1px solid var(--line);display:flex;just
       <div class="note"><small>Nationality</small><div class="note-v">Mexican 🇲🇽 — CDMX</div></div>
       <div class="note"><small>Languages</small><div class="note-v">ES · EN · IT · FR</div></div>
       <div class="note"><small>Education</small><div class="note-v">Marangoni <span style="color:var(--burg)">Scholarship · CUM LAUDE</span> · Iberoamericana</div></div>
-      <div class="note"><small>Tools</small><div class="note-v">Adobe CC · Figma · Capture One · AI & CGI</div></div>
       <div class="note"><small>Work Permit</small><div class="note-v">Valid 10-year EU work permit 🇪🇺</div></div>
     </div>
   </div>
@@ -373,9 +385,9 @@ footer{padding:28px 28px 40px;border-top:1px solid var(--line);display:flex;just
     <div class="portrait">
       <img src="images/img_png_001.jpg" alt="Sophia Boleaga">
     </div>
-    <div style="display:inline-block;background:white;padding:8px 8px 28px 8px;box-shadow:2px 4px 14px rgba(31,26,23,0.18);transform:rotate(2deg);align-self:flex-end;margin-right:12px">
-      <img src="images/baby_sophia_polaroid.jpg" alt="Baby Sophia — Mexico City" style="width:100px;display:block;filter:contrast(1.05) saturate(0.9)">
-      <div style="text-align:center;margin-top:8px;font-family:var(--H);font-style:italic;font-size:.6rem;color:#888;letter-spacing:.04em">cdmx, always</div>
+    <div style="display:inline-block;background:white;padding:8px 8px 28px 8px;box-shadow:2px 4px 14px rgba(31,26,23,0.18);transform:rotate(-2deg);align-self:flex-start;margin-left:-20px;margin-top:-40px;position:relative;z-index:2">
+      <img src="images/baby_sophia_polaroid.jpg" alt="Baby Sophia — Mexico City" style="width:130px;display:block;filter:contrast(1.05) saturate(0.9)">
+      <div style="text-align:center;margin-top:8px;font-family:var(--H);font-style:italic;font-size:.6rem;color:#888;letter-spacing:.04em">Born Fashionista</div>
     </div>
   </div>
 </section>
@@ -484,12 +496,12 @@ footer{padding:28px 28px 40px;border-top:1px solid var(--line);display:flex;just
   </div>
 
   <!-- NAP -->
-  <div class="ec-logo-row sr"><img src="images/img_jpeg_024.jpeg" alt="NET-A-PORTER" class="ec-logo"></div>
-  <div class="sec-label sr">NET-A-PORTER</div>
+  <div class="sec-label sr" style="font-size:1rem;letter-spacing:.15em">NET-A-PORTER</div>
   <div class="ec-grid sr d1">
-    <div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_025.jpeg" alt="NET-A-PORTER" class="ec-img"><div class="ec-over"><div class="ec-brand">NET-A-PORTER</div><div class="ec-role">RTW · On-model</div></div></div></div>
-<div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_026.jpeg" alt="NET-A-PORTER" class="ec-img"><div class="ec-over"><div class="ec-brand">NET-A-PORTER</div><div class="ec-role">RTW · On-model</div></div></div></div>
-<div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_027.jpeg" alt="NET-A-PORTER" class="ec-img"><div class="ec-over"><div class="ec-brand">NET-A-PORTER</div><div class="ec-role">RTW · On-model</div></div></div></div>
+    <div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_025.jpeg" alt="Woolford" class="ec-img"><div class="ec-over"><div class="ec-brand">Woolford</div><div class="ec-role">RTW · On-model</div></div></div></div>
+<div class="ec-item"><div class="ec-img-wrap"><img src="images/nap_rick_owens.jpg" alt="Rick Owens" class="ec-img"><div class="ec-over"><div class="ec-brand">Rick Owens</div><div class="ec-role">RTW · On-model</div></div></div></div>
+<div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_026.jpeg" alt="Frame" class="ec-img"><div class="ec-over"><div class="ec-brand">Frame</div><div class="ec-role">RTW · On-model</div></div></div></div>
+<div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_027.jpeg" alt="Jean Paul Gaultier" class="ec-img"><div class="ec-over"><div class="ec-brand">Jean Paul Gaultier</div><div class="ec-role">RTW · On-model</div></div></div></div>
 <div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_028.jpeg" alt="Burberry" class="ec-img"><div class="ec-over"><div class="ec-brand">Burberry</div><div class="ec-role">On-model</div></div></div></div>
 <div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_029.jpeg" alt="Burberry" class="ec-img"><div class="ec-over"><div class="ec-brand">Burberry</div><div class="ec-role">On-model</div></div></div></div>
 <div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_030.jpeg" alt="Citizens of Humanity" class="ec-img"><div class="ec-over"><div class="ec-brand">Citizens of Humanity</div><div class="ec-role">On-model</div></div></div></div>
@@ -508,20 +520,30 @@ footer{padding:28px 28px 40px;border-top:1px solid var(--line);display:flex;just
 <div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_043.jpeg" alt="Veronica Beard" class="ec-img"><div class="ec-over"><div class="ec-brand">Veronica Beard</div><div class="ec-role">On-model</div></div></div></div>
   </div>
   <div class="sr d1" style="margin-bottom:32px">
-    <div class="proj-vid-label">Studio detail — product in motion</div>
-    <video controls playsinline class="proj-video" style="max-width:500px">
-      <source src="images/video_001.mp4" type="video/mp4">
-    </video>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start">
+      <div>
+        <div class="proj-vid-label">Sporty &amp; Rich product detail</div>
+        <video autoplay muted loop playsinline class="proj-video" style="width:100%;cursor:pointer" onclick="this.paused?this.play():this.pause()">
+          <source src="images/video_001.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div>
+        <div class="proj-vid-label">Staud bag product detail</div>
+        <video autoplay muted loop playsinline class="proj-video" style="width:100%;cursor:pointer" onclick="this.paused?this.play():this.pause()">
+          <source src="images/video_staud.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
   </div>
 
 
   <div class="rule"></div>
 
   <!-- MR PORTER e-commerce grid -->
-  <div class="ec-logo-row sr"><img src="images/img_png_003.png" alt="MR PORTER" class="ec-logo"></div>
-  <div class="sec-label sr">MR PORTER</div>
+  <div class="sec-label sr" style="font-size:1rem;letter-spacing:.15em">MR PORTER</div>
   <div class="ec-grid sr d1">
     <div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_044.jpeg" alt="A.P.C." class="ec-img"><div class="ec-over"><div class="ec-brand">A.P.C.</div><div class="ec-role">RTW Men · On-model</div></div></div></div>
+<div class="ec-item"><div class="ec-img-wrap"><img src="images/mrp_jacquemus.jpg" alt="Jacquemus" class="ec-img"><div class="ec-over"><div class="ec-brand">Jacquemus</div><div class="ec-role">RTW Men · On-model</div></div></div></div>
 <div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_045.jpeg" alt="Brunello Cucinelli" class="ec-img"><div class="ec-over"><div class="ec-brand">Brunello Cucinelli</div><div class="ec-role">RTW Men · On-model</div></div></div></div>
 <div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_046.jpeg" alt="Burberry" class="ec-img"><div class="ec-over"><div class="ec-brand">Burberry</div><div class="ec-role">RTW Men · On-model</div></div></div></div>
 <div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_047.jpeg" alt="Burberry" class="ec-img"><div class="ec-over"><div class="ec-brand">Burberry</div><div class="ec-role">RTW Men · On-model</div></div></div></div>
@@ -547,10 +569,20 @@ footer{padding:28px 28px 40px;border-top:1px solid var(--line);display:flex;just
 <div class="ec-item"><div class="ec-img-wrap"><img src="images/img_jpeg_067.jpeg" alt="Valentino" class="ec-img"><div class="ec-over"><div class="ec-brand">Valentino</div><div class="ec-role">RTW Men · On-model</div></div></div></div>
   </div>
   <div class="sr d1" style="margin-bottom:32px">
-    <div class="proj-vid-label">Product detail — Marni shirt in motion</div>
-    <video controls playsinline class="proj-video" style="max-width:500px">
-      <source src="images/video_002.mp4" type="video/mp4">
-    </video>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start">
+      <div>
+        <div class="proj-vid-label">Product detail — Marni shirt in motion</div>
+        <video autoplay muted loop playsinline class="proj-video" style="width:100%;cursor:pointer" onclick="this.paused?this.play():this.pause()">
+          <source src="images/video_002.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div>
+        <div class="proj-vid-label">Product detail</div>
+        <video autoplay muted loop playsinline class="proj-video" style="width:100%;cursor:pointer" onclick="this.paused?this.play():this.pause()">
+          <source src="images/video_mrp_detail.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
   </div>
 
 
@@ -641,7 +673,7 @@ footer{padding:28px 28px 40px;border-top:1px solid var(--line);display:flex;just
       <div class="fs-dot" onclick="fsGo(5)"></div>
     </div>
     <div style="border-radius:6px;overflow:hidden;margin-bottom:16px">
-      <video controls playsinline style="width:100%;display:block;border-radius:6px">
+      <video autoplay muted loop playsinline controls style="width:60%;display:block;border-radius:6px;margin:0 auto">
         <source src="images/video_003.mp4" type="video/mp4">
       </video>
     </div>
@@ -685,12 +717,30 @@ footer{padding:28px 28px 40px;border-top:1px solid var(--line);display:flex;just
     <p>Fashion stories developed across magazine contexts, brand productions, and personal creative direction.</p>
   </div>
 
+  <!-- The Paddock Journal -->
+  <div class="proj-block sr">
+    <div class="proj-header">
+      <div class="proj-tag">Editorial · Stylist · The Paddock Journal · Birmingham</div>
+      <div class="proj-title">The Paddock Journal — Betty Editorial</div>
+      <p class="proj-desc">End-to-end styling of an editorial shoot for The Paddock Journal, on location in Birmingham. Full creative responsibility across looks, styling direction, and on-set coordination. Published on Substack and shared across Instagram to an audience of 30.5k.</p>
+      <div style="display:flex;gap:12px;margin-top:16px;flex-wrap:wrap">
+        <a href="https://thepaddockjournal.substack.com/p/from-race-tracks-to-world-cups-betty" target="_blank" rel="noopener" class="proj-link">Read the article ↗</a>
+        <a href="https://www.instagram.com/p/Db0tSS1jTtq/?img_index=1" target="_blank" rel="noopener" class="proj-link">View on Instagram ↗</a>
+      </div>
+    </div>
+    <div style="background:var(--card);border:1px solid var(--line);border-radius:16px;padding:40px;text-align:center;color:var(--muted);font-family:var(--H);font-style:italic">
+      Images coming soon — upload your Paddock Journal shoot images here
+    </div>
+  </div>
+
+  <div class="proj-divider"></div>
+
   <!-- Numero Berlin -->
   <div class="proj-block sr">
     <div class="proj-header">
       <div class="proj-tag">Editorial · Styling Assistant · Numéro Berlin · SS22</div>
       <div class="proj-title">Numéro Berlin — Empathy Issue SS22</div>
-      <p class="proj-desc">Worked as Styling Assistant on an editorial for Numéro Berlin's Empathy Issue SS22 — supporting the lead stylist across preparation, set, and post-shoot organisation. Shot on location in Milan.</p>
+      <p class="proj-desc">Worked as Styling Assistant for the stylist Elisa Zaccanti on an editorial for Numéro Berlin's Empathy Issue SS22 — across preparation, set, and post-shoot organisation. Shot on location in Milan.</p>
     </div>
 
     <!-- Cover -->
@@ -757,7 +807,7 @@ footer{padding:28px 28px 40px;border-top:1px solid var(--line);display:flex;just
     <div class="proj-header">
       <div class="proj-tag">Editorial · Styling Assistant · The Collector</div>
       <div class="proj-title">The Collector</div>
-      <p class="proj-desc">Worked as Styling Assistant on an editorial for The Collector — supporting the lead stylist with look preparation, set dressing, and on-set coordination.</p>
+      <p class="proj-desc">Worked as Styling Assistant for the stylist Carmelo Corvaia on an editorial for The Collector — supporting with look preparation, set dressing, and on-set coordination, pickups and returns.</p>
     </div>
 
     <!-- Lightbox -->
@@ -814,7 +864,7 @@ footer{padding:28px 28px 40px;border-top:1px solid var(--line);display:flex;just
     <div class="proj-header">
       <div class="proj-tag">Christmas Editorial · Lake Como · Biffi Boutiques · 2022</div>
       <div class="proj-title">Biffi Christmas Editorial</div>
-      <p class="proj-desc">End-to-end production of the Biffi Boutiques Christmas editorial, shot on location at Lake Como. Following climate delays, the entire timeline was restructured to deliver two full shoots in one day — on schedule and on budget.</p>
+      <p class="proj-desc">End-to-end production and Styling of the Biffi Boutiques Christmas editorial, shot on location at Lake Como. Following climate delays, the entire timeline was restructured and optimized to deliver two full shoots in one day; Christmas campaign and "Sciurissima" capsule drop with Edoardo Gallorini. Delivering the assets on schedule and on budget.</p>
     </div>
     <div class="biffi-gallery sr d1">
       <div class="biffi-item"><img src="images/img_jpeg_001.jpeg" alt="Biffi Christmas Editorial · Lake Como" class="biffi-img"><div class="biffi-over"><span>Biffi Christmas Editorial · Lake Como</span></div></div>
@@ -869,23 +919,9 @@ footer{padding:28px 28px 40px;border-top:1px solid var(--line);display:flex;just
     </div>
     <div class="proj-gallery two-col sr d1">
       <img src="images/come_un_tuono_bts.jpg" alt="Come un Tuono — BTS film strip" class="proj-img" style="object-fit:cover;object-position:center">
-      <img src="images/come_un_tuono_title.jpg" alt="Come un Tuono — title card" class="proj-img" style="object-fit:cover;object-position:center">
     </div>
   </div>
 
-  <div class="proj-divider"></div>
-
-  <!-- Fashion Mood -->
-  <div class="proj-block sr">
-    <div class="proj-header">
-      <div class="proj-tag">Writing · Fashion Mood Mexican Magazine</div>
-      <div class="proj-title">Fashion Mood Magazine MX</div>
-      <p class="proj-desc">Fashion and culture contributor for Fashion Mood Mexico — publishing profiles, trend analysis, and cultural fashion commentary including a feature on Alaíde as the ideal contemporary profile for new generations.</p>
-    </div>
-    <div class="proj-gallery single sr d1">
-      <img src="images/fashion_mood_mexico.jpg" alt="Fashion Mood Magazine MX" class="proj-img">
-    </div>
-  </div>
 
 </section>
 
